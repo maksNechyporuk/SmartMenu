@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartMenu.Api", "SmartMenu.Api\SmartMenu.Api.csproj", "{B779A8E8-40CA-40E1-8468-F83198C44413}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartMenu.Shared", "SmartMenu.Shared\SmartMenu.Shared.csproj", "{AEE48FCB-A10D-4F92-A9FC-C38CAB05A6A0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Modules", "Modules", "{74DF8B47-37E6-4D1B-85B5-0836B02B12C5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Identity", "Identity", "{8B49DC22-6CB2-4AEA-8134-D4F3B14A8524}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartMenu.Identity", "Modules\Identity\SmartMenu.Identity\SmartMenu.Identity.csproj", "{6C69A112-4DBE-4EF9-8479-B85E00D25695}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Catalog", "Catalog", "{ABDA960D-236E-4BD2-B915-369F804AAE1A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartMenu.Catalog", "Modules\Catalog\SmartMenu.Catalog\SmartMenu.Catalog.csproj", "{F6910EB2-B527-4981-AB44-C3B9A6736B70}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Ordering", "Ordering", "{B4A21084-A4AC-4EB5-9A1D-2A9E9944D5FE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartMenu.Ordering", "Modules\Ordering\SmartMenu.Ordering\SmartMenu.Ordering.csproj", "{7A27B33D-BCFC-4137-BFC6-06F4CC349A80}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B779A8E8-40CA-40E1-8468-F83198C44413}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B779A8E8-40CA-40E1-8468-F83198C44413}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B779A8E8-40CA-40E1-8468-F83198C44413}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B779A8E8-40CA-40E1-8468-F83198C44413}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AEE48FCB-A10D-4F92-A9FC-C38CAB05A6A0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AEE48FCB-A10D-4F92-A9FC-C38CAB05A6A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AEE48FCB-A10D-4F92-A9FC-C38CAB05A6A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AEE48FCB-A10D-4F92-A9FC-C38CAB05A6A0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6C69A112-4DBE-4EF9-8479-B85E00D25695}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C69A112-4DBE-4EF9-8479-B85E00D25695}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C69A112-4DBE-4EF9-8479-B85E00D25695}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C69A112-4DBE-4EF9-8479-B85E00D25695}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F6910EB2-B527-4981-AB44-C3B9A6736B70}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6910EB2-B527-4981-AB44-C3B9A6736B70}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6910EB2-B527-4981-AB44-C3B9A6736B70}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6910EB2-B527-4981-AB44-C3B9A6736B70}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A27B33D-BCFC-4137-BFC6-06F4CC349A80}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A27B33D-BCFC-4137-BFC6-06F4CC349A80}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A27B33D-BCFC-4137-BFC6-06F4CC349A80}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A27B33D-BCFC-4137-BFC6-06F4CC349A80}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{8B49DC22-6CB2-4AEA-8134-D4F3B14A8524} = {74DF8B47-37E6-4D1B-85B5-0836B02B12C5}
+		{6C69A112-4DBE-4EF9-8479-B85E00D25695} = {8B49DC22-6CB2-4AEA-8134-D4F3B14A8524}
+		{ABDA960D-236E-4BD2-B915-369F804AAE1A} = {74DF8B47-37E6-4D1B-85B5-0836B02B12C5}
+		{F6910EB2-B527-4981-AB44-C3B9A6736B70} = {ABDA960D-236E-4BD2-B915-369F804AAE1A}
+		{B4A21084-A4AC-4EB5-9A1D-2A9E9944D5FE} = {74DF8B47-37E6-4D1B-85B5-0836B02B12C5}
+		{7A27B33D-BCFC-4137-BFC6-06F4CC349A80} = {B4A21084-A4AC-4EB5-9A1D-2A9E9944D5FE}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FastEndpoints" Version="8.0.1" />
+    <PackageReference Include="FastEndpoints.Security" Version="8.0.1" />
+    <PackageReference Include="FastEndpoints.Swagger" Version="8.0.1" />
+    <PackageReference Include="MassTransit" Version="8.5.8" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SmartMenu.Shared\SmartMenu.Shared.csproj" />
+    <ProjectReference Include="..\Modules\Catalog\SmartMenu.Catalog\SmartMenu.Catalog.csproj" />
+    <ProjectReference Include="..\Modules\Ordering\SmartMenu.Ordering\SmartMenu.Ordering.csproj" />
+    <ProjectReference Include="..\Modules\Identity\SmartMenu.Identity\SmartMenu.Identity.csproj" />
+  </ItemGroup>
+
+</Project>
